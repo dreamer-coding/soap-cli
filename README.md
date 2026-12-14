@@ -2,7 +2,7 @@
     <img src=".github/logo.png" alt="Soap Tool Logo" width="620"/>
 </p>
 
-Soap CLI is a focused grammar, linting, and security scanning tool built with the Fossil Logic C App template. It helps clean, analyze, and secure text and code with powerful style, correctness, and vulnerability checks. The tool can also be used with a full Text User Interface powered by Fossil Fi.
+Soap CLI is a focused grammar, linting, and security scanning tool built with the Fossil Logic. It helps clean, analyze, and secure text and code with powerful style, correctness, and vulnerability checks. The tool can also be used with a full Text User Interface powered by Fossil Fi.
 
 ## **Key Features**
 
