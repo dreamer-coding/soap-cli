@@ -25,20 +25,9 @@ Soap CLI is a focused grammar, linting, and security scanning tool built with th
 | `--color`    | Enable color for all output. (`"enable",disable,auto`) |
 | `--clear`    | Clear terminal or console output.                      |
 
-| **Command** | **Description** | **Subcommands** | **Flags** |
+| **Command** | **Description** | **Short_Key_Flags** | **Long_Key_Flags** |
 |-------------|-----------------|-----------------|-----------|
-| `show` | Display files and directories | `files`, `dirs`, `tree`, `info` | `--path`, `--recursive`, `--hidden`, `--size`, `--sort` |
-| `copy` | Copy files or directories | `file`, `dir`, `recursive` | `--source`, `--destination`, `--force`, `--preserve`, `--dry-run` |
-| `move` | Move or rename files/directories | `file`, `dir`, `rename` | `--source`, `--destination`, `--force`, `--dry-run` |
-| `remove` | Safely delete files or directories | `file`, `dir`, `trash`, `purge` | `--path`, `--recursive`, `--force`, `--trash`, `--dry-run` |
-| `create` | Create files or directories | `file`, `dir`, `template` | `--path`, `--content`, `--template`, `--force`, `--mode` |
-| `search` | Search by name or content | `name`, `content`, `pattern`, `type` | `--path`, `--query`, `--regex`, `--case-sensitive`, `--hidden` |
-| `archive` | Create, extract, or list archives | `create`, `extract`, `list`, `test` | `--input`, `--output`, `--format`, `--password`, `--overwrite` |
-| `sync` | Synchronize directories | `push`, `pull`, `mirror`, `compare` | `--source`, `--destination`, `--dry-run`, `--delete`, `--exclude` |
-| `introspect` | Deep file inspection | `metadata`, `permissions`, `links`, `hash`, `mime` | `--path`, `--algorithm`, `--follow-links`, `--recursive` |
-| `dedupe` | Find and handle duplicate files | `scan`, `list`, `remove`, `hardlink`, `report` | `--path`, `--recursive`, `--algorithm`, `--min-size`, `--dry-run` |
-| `process` | Manage and inspect system processes | `list`, `show`, `start`, `stop`, `restart`, `kill` | `--pid`, `--name`, `--signal`, `--force`, `--timeout` |
-| `undo` | Revert previous operations | `last`, `list`, `apply`, `clear` | `--operation`, `--history`, `--force`, `--dry-run` |
+| `...` | N/A | N/A | N/A |
 
 ## **Prerequisites**
 
